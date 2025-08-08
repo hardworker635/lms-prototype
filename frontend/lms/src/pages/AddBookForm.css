@@ -1,0 +1,107 @@
+.big-contain{
+  background-color: #5d5c61;
+}
+
+
+.form-container {
+    text-align: center;
+    background-color: #7395ae;
+   
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+
+  .form-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: white;
+  }
+  
+
+  .form-input {
+    display: block;
+    margin-bottom: 15px;
+    
+  }
+  
+  .form-label {
+    font-weight: bold;
+    color: white;
+  }
+  
+  .form-input input {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+
+  .form-button {
+    background-color: #88868e;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 17px;
+
+    width: 50%;
+
+  }
+  
+  .form-button:hover {
+    background-color: #5d5c61;
+  }
+  
+  /* AddBookForm.css */
+/* 
+.form-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.form-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-input {
+  margin-bottom: 15px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+button[type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3;
+} */
